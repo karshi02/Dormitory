@@ -1,0 +1,43 @@
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+.pnpm-store/
+
+# ─── Build outputs ──────────────────────────────────────────
+.next/
+dist/
+build/
+out/
+
+# ─── Environment variables ──────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+!.env.example
+
+# ─── Prisma ─────────────────────────────────────────────────
+packages/db/prisma/migrations/
+
+# ─── Logs ───────────────────────────────────────────────────
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ─── OS ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Editor ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ─── Turbo ──────────────────────────────────────────────────
+.turbo/
+
+# ─── Docker ─────────────────────────────────────────────────
+.dockerignore
+
+# ─── TypeScript ─────────────────────────────────────────────
+*.tsbuildinfo
